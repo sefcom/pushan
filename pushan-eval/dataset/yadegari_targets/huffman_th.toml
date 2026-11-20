@@ -1,0 +1,6 @@
+name = "huffman_th_yadegari"
+obfuscator = "themida"
+original_binary = "./original_binaries/huffman.exe"
+deobfuscated_cfg = "./themida/huffman_th_simplified.dot"
+original_func = 0x4019F0
+only_calls = true

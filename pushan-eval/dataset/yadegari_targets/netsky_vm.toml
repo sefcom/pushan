@@ -1,0 +1,6 @@
+name = "netsky_vm_yadegari"
+obfuscator = "vmprotect"
+original_binary = "./original_binaries/netsky1.exe"
+deobfuscated_cfg = "./vmprotect/netsky1_vm_simplified.dot"
+original_func = 0x401740
+only_calls = true

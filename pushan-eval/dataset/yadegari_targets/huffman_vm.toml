@@ -1,0 +1,6 @@
+name = "huffman_vm_yadegari"
+obfuscator = "vmprotect"
+original_binary = "./original_binaries/huffman.exe"
+deobfuscated_cfg = "./vmprotect/huffman_vm_simplified.dot"
+original_func = 0x4019F0
+only_calls = true

@@ -1,0 +1,82 @@
+digraph G {
+	size="10,10";
+    fontname = Helvetica;
+    fontsize =14;
+    center = TRUE;
+    ratio = auto;
+    B0 [shape=box, label="0"];
+    B0 -> B2
+    B2 [shape=box, label=" GetWindowsDirectoryA", color="grey", style="filled",fontsize=18];
+    B2 -> B3
+    B3 [shape=box, label="3"];
+    B3 -> B4
+    B4 [shape=box, label=" GetModuleHandleA", color="grey", style="filled",fontsize=18];
+    B4 -> B5
+    B5 [shape=box, label="5"];
+    B5 -> B9
+    B9 [shape=box, label=" GetModuleFileNameA", color="grey", style="filled",fontsize=18];
+    B9 -> B10
+    B10 [shape=box, label="10"];
+    B10 -> B11
+    B11 [shape=box, label="11"];
+    B11 -> B12
+    B12 [shape=box, label=" strcat", color="grey", style="filled",fontsize=18];
+    B12 -> B34
+    B12 -> B33
+    B12 -> B20
+    B12 -> B13
+    B13 [shape=box, label="13"];
+    B13 -> B15
+    B15 [shape=box, label=" CopyFileA", color="grey", style="filled",fontsize=18];
+    B15 -> B47
+    B15 -> B37
+    B15 -> B16
+    B16 [shape=box, label="16"];
+    B16 -> B18
+    B18 [shape=box, label=" GetSystemDirectoryA", color="grey", style="filled",fontsize=18];
+    B18 -> B19
+    B19 [shape=box, label="19"];
+    B19 -> B11
+    B20 [shape=box, label="20"];
+    B20 -> B22
+    B22 [shape=box, label="22"];
+    B22 -> B23
+    B23 [shape=box, label=" memset", color="grey", style="filled",fontsize=18];
+    B23 -> B26
+    B23 -> B25
+    B23 -> B24
+    B24 [shape=box, label="24"];
+    B24 -> B22
+    B25 [shape=box, label="25"];
+    B25 -> B22
+    B26 [shape=box, label="26"];
+    B26 -> B27
+    B27 [shape=box, label="27"];
+    B27 -> B28
+    B28 [shape=box, label=" strcpy", color="grey", style="filled",fontsize=18];
+    B28 -> B31
+    B28 -> B29
+    B29 [shape=box, label="29"];
+    B29 -> B27
+    B31 [shape=box, label="31"];
+    B31 -> B11
+    B33 [shape=box, label="33"];
+    B33 -> B11
+    B34 [shape=box, label="34"];
+    B34 -> B15
+    B37 [shape=box, label="37"];
+    B37 -> B20
+    B37 -> B38
+    B38 [shape=box, label="38"];
+    B38 -> B41
+    B41 [shape=box, label=" sprintf", color="grey", style="filled",fontsize=18];
+    B41 -> B42
+    B42 [shape=box, label="42"];
+    B42 -> B44
+    B44 [shape=box, label=" SetFileAttributesA", color="grey", style="filled",fontsize=18];
+    B44 -> B20
+    B44 -> B45
+    B45 [shape=box, label="45"];
+    B45 -> B44
+    B47 [shape=box, label="47"];
+}

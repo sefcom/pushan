@@ -1,0 +1,108 @@
+digraph G {
+	size="10,10";
+    fontname = Helvetica;
+    fontsize =14;
+    center = TRUE;
+    ratio = auto;
+    B0 [shape=box, label=" push dword 0xb1829c \l push dword 0x12fe30 \l call 0x78180750 \l"];
+    B0 -> B2
+    B2 [shape=box, label=" strncpy", color="grey", style="filled",fontsize=18];
+    B2 -> B3
+    B3 [shape=box, label=" mov cl, 0x62 \l test cl, cl \l jnz 0x401375 \l"];
+    B3 -> B6
+    B3 -> B3
+    B6 [shape=box, label=" mov dword [0x12fe3e], 0x6b61622e \l mov byte [0x12fe42], 0x0 \l push dword 0x12fe30 \l push dword [0x12fe20] \l call 0x7c80e104 \l"];
+    B6 -> B10
+    B10 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B10 -> B55
+    B10 -> B30
+    B10 -> B11
+    B11 [shape=box, label=" push eax \l push dword 0x7ffdec00 \l push edx \l push dword 0x0 \l push dword 0x12fe20 \l push ebp \l push dword 0xb1829c \l push dword 0x404380 \l push dword 0x0 \l call 0x7c831f4b \l"];
+    B11 -> B15
+    B15 [shape=box, label=" DeleteFileW", color="grey", style="filled",fontsize=18];
+    B15 -> B16
+    B16 [shape=box, label=" push dword 0xb1829c \l push 0x2 \l push 0x0 \l push 0x0 \l push dword [0x12fe20] \l push dword [0x12fe1c] \l call 0x7c835ec6 \l"];
+    B16 -> B23
+    B23 [shape=box, label=" MoveFileWithProgressA", color="grey", style="filled",fontsize=18];
+    B23 -> B24
+    B24 [shape=box, label=" push 0x0 \l push dword 0xb1829c \l push dword 0x12fe30 \l push dword 0xb1829c \l push dword [0x12fe18] \l call 0x7c80e104 \l"];
+    B24 -> B10
+    B30 [shape=box, label=" test esi, esi \l push dword [0x12fe1c] \l lea eax, [ebp-0x8] \l push eax \l call 0x7c811588 \l"];
+    B30 -> B36
+    B36 [shape=box, label=" RtlInitString", color="grey", style="filled",fontsize=18];
+    B36 -> B37
+    B37 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B37 -> B38
+    B38 [shape=box, label=" o16 invalid  \l mov eax, 0x12fe08 \l add eax, ebp \l mov [0x12fe04], eax \l mov esp, [0x12fe04] \l mov dword [0x12fe14], 0x33990b95 \l pop dword [0x40f1ff] \l mov dword [esp], 0x0 \l mov dword [esp], 0x80 \l mov dword [esp], 0x3 \l mov dword [0x12fe14], 0x698730b2 \l mov dword [esp], 0x0 \l mov dword [esp], 0xc0000000 \l push dword [0x40f1ff] \l push dword [0x12fe08] \l call 0x7c80e104 \l"];
+    B38 -> B10
+    B55 [shape=box, label=" push dword [0x12fe20] \l push dword [0x12fe1c] \l push dword [0x12fe18] \l push dword [0x12fe14] \l push dword [0x12fe10] \l push dword [0x12fe0c] \l push dword 0x0 \l call 0x7c8107f0 \l"];
+    B55 -> B64
+    B64 [shape=box, label=" CreateFileW", color="grey", style="filled",fontsize=18];
+    B64 -> B65
+    B65 [shape=box, label=" push dword 0xb1829c \l mov dword [esp], 0x0 \l mov dword [0x12fe10], 0x2292699e \l mov dword [0x12fe0c], 0x2292699e \l xor dword [esp], 0x43e884ce \l mov dword [0x12fe08], 0x2292699e \l push eax \l mov esi, 0x0 \l cmp [ebp+0x1c], esi \l mov dword [esp], 0x0 \l push dword [0x12fe14] \l push dword [0x12fe10] \l push dword [0x12fe0c] \l push dword [0x12fe08] \l push dword [0x12fe04] \l push dword 0x110 \l push dword 0x7c91003d \l push dword 0x210001 \l push dword 0x871ea08e \l push esp \l push dword 0x12fdfc \l push dword 0x0 \l push dword 0xfa102063 \l call 0x7c809420 \l"];
+    B65 -> B83
+    B83 [shape=box, label=" CreateFileMappingW", color="grey", style="filled",fontsize=18];
+    B83 -> B84
+    B84 [shape=box, label=" mov dword [0x12fe18], 0x6c57e1b1 \l xor dword [esp], 0x50587896 \l mov dword [esp], 0x0 \l mov dword [0x12fe10], 0x5c499ddf \l mov dword [esp], 0x2 \l push 0x0 \l push dword [0x12fe18] \l push dword [0x12fe14] \l push dword [0x12fe10] \l push dword [0x12fe0c] \l push eax \l call 0x7c80b926 \l"];
+    B84 -> B96
+    B96 [shape=box, label=" MapViewOfFileEx", color="grey", style="filled",fontsize=18];
+    B96 -> B97
+    B97 [shape=box, label=" mov dword [esp], 0x4 \l mov dword [0x12fe14], 0x7be0346e \l mov dword [esp], 0x0 \l push dword [0x12fe18] \l push dword [0x12fe14] \l push dword [0x12fe0c] \l push 0xff \l call 0x7c809b02 \l"];
+    B97 -> B105
+    B105 [shape=box, label=" VirtualAllocEx", color="grey", style="filled",fontsize=18];
+    B105 -> B106
+    B106 [shape=box, label=" mov dword [esp], 0x0 \l jmp 0x78144a20 \l"];
+    B106 -> B108
+    B108 [shape=box, label=" memset", color="grey", style="filled",fontsize=18];
+    B108 -> B109
+    B109 [shape=box, label=" mov cl, 0x6e \l test cl, cl \l jnz 0x4010c5 \l"];
+    B109 -> B112
+    B109 -> B109
+    B112 [shape=box, label=" mov eax, 0x7 \l cmp eax, 0x104 \l jae 0x4010ed \l"];
+    B112 -> B114
+    B114 [shape=box, label=" mov cl, 0x6e \l test cl, cl \l jnz 0x4010e0 \l"];
+    B114 -> B117
+    B114 -> B114
+    B117 [shape=box, label=" push dword 0xe5 \l push dword 0x401000 \l push dword 0x12fde4 \l"];
+    B117 -> B118
+    B118 [shape=box, label=" jmp 0x78144fb0 \l"];
+    B118 -> B119
+    B119 [shape=box, label=" memcpy", color="grey", style="filled",fontsize=18];
+    B119 -> B121
+    B119 -> B120
+    B120 [shape=box, label=" push dword 0x4 \l push dword 0xb500e5 \l"];
+    B120 -> B118
+    B121 [shape=box, label=" rand", color="grey", style="filled",fontsize=18];
+    B121 -> B122
+    B122 [shape=box, label=" push ebp \l push dword 0x4c878b \l push dword [esp+0x4] \l mov edi, [0x12fdfc] \l mov esi, 0x80 \l mov ecx, 0xe0 \l add esi, edi \l lea ebx, [ecx+esi+0x18] \l push 0x5 \l push dword 0x403144 \l push ebx \l call 0x78144ed6 \l"];
+    B122 -> B129
+    B129 [shape=box, label=" strncmp", color="grey", style="filled",fontsize=18];
+    B129 -> B130
+    B130 [shape=box, label=" mov dword [0x12fe0c], 0xb500e5 \l mov dword [esp+0x4], 0x403168 \l jmp 0x78142611 \l"];
+    B130 -> B132
+    B132 [shape=box, label=" printf", color="grey", style="filled",fontsize=18];
+    B132 -> B133
+    B133 [shape=box, label=" NtUnmapViewOfSection", color="grey", style="filled",fontsize=18];
+    B133 -> B134
+    B134 [shape=box, label=" test edi, edi \l mov dword [esp], 0x8000 \l mov dword [0x12fe14], 0x64 \l push dword [0x12fe18] \l push dword [0x12fe14] \l call 0x7c809b92 \l"];
+    B134 -> B141
+    B141 [shape=box, label=" VirtualFreeEx", color="grey", style="filled",fontsize=18];
+    B141 -> B142
+    B142 [shape=box, label=" cmp eax, 0xf4 \l jz dword 0x7c830a42 \l"];
+    B142 -> B151
+    B142 -> B144
+    B144 [shape=box, label=" mov ecx, 0x0 \l"];
+    B144 -> B145
+    B145 [shape=box, label=" cmp ecx, 0x3 \l mov dword [0x12fe08], 0x0 \l"];
+    B145 -> B148
+    B148 [shape=box, label=" NtClose", color="grey", style="filled",fontsize=18];
+    B148 -> B149
+    B149 [shape=box, label=" jl dword 0x7c830a2a \l"];
+    B149 -> B153
+    B149 -> B150
+    B150 [shape=box, label=" mov eax, [0x12fe2c] \l"];
+    B150 -> B142
+    B151 [shape=box, label=" mov ecx, eax \l and ecx, 0x10000003 \l"];
+    B151 -> B145
+    B153 [shape=box, label=" mov ebx, 0x0 \l or ebx, 0x0 \l"];
+}

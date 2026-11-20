@@ -1,0 +1,307 @@
+digraph G {
+	size="10,10";
+    fontname = Helvetica;
+    fontsize =14;
+    center = TRUE;
+    ratio = auto;
+    B0 [shape=box, label="0"];
+    B0 -> B1
+    B1 [shape=box, label="1"];
+    B1 -> B3
+    B3 [shape=box, label=" RtlUnicodeToMultiByteSize", color="grey", style="filled",fontsize=18];
+    B3 -> B141
+    B3 -> B4
+    B4 [shape=box, label="4"];
+    B4 -> B14
+    B14 [shape=box, label=" RtlUnicodeStringToAnsiString", color="grey", style="filled",fontsize=18];
+    B14 -> B324
+    B14 -> B142
+    B14 -> B73
+    B14 -> B15
+    B15 [shape=box, label="15"];
+    B15 -> B61
+    B61 [shape=box, label="61"];
+    B61 -> B1
+    B73 [shape=box, label="73"];
+    B73 -> B61
+    B141 [shape=box, label="141"];
+    B141 -> B4
+    B142 [shape=box, label="142"];
+    B142 -> B212
+    B212 [shape=box, label="212"];
+    B212 -> B220
+    B220 [shape=box, label="220"];
+    B220 -> B224
+    B224 [shape=box, label=" strcat", color="grey", style="filled",fontsize=18];
+    B224 -> B501
+    B224 -> B226
+    B224 -> B225
+    B225 [shape=box, label="225"];
+    B225 -> B220
+    B226 [shape=box, label="226"];
+    B226 -> B231
+    B231 [shape=box, label=" GetSystemWindowsDirectoryA", color="grey", style="filled",fontsize=18];
+    B231 -> B232
+    B232 [shape=box, label="232"];
+    B232 -> B305
+    B305 [shape=box, label=" RtlAllocateHeap", color="grey", style="filled",fontsize=18];
+    B305 -> B306
+    B306 [shape=box, label="306"];
+    B306 -> B312
+    B312 [shape=box, label=" GetModuleFileNameW", color="grey", style="filled",fontsize=18];
+    B312 -> B313
+    B313 [shape=box, label="313"];
+    B313 -> B14
+    B324 [shape=box, label="324"];
+    B324 -> B335
+    B335 [shape=box, label=" memmove", color="grey", style="filled",fontsize=18];
+    B335 -> B336
+    B336 [shape=box, label="336"];
+    B336 -> B338
+    B338 [shape=box, label=" RtlFreeAnsiString", color="grey", style="filled",fontsize=18];
+    B338 -> B341
+    B338 -> B339
+    B339 [shape=box, label="339"];
+    B339 -> B338
+    B341 [shape=box, label="341"];
+    B341 -> B411
+    B411 [shape=box, label=" strstr", color="grey", style="filled",fontsize=18];
+    B411 -> B412
+    B412 [shape=box, label="412"];
+    B412 -> B421
+    B421 [shape=box, label=" strcpy", color="grey", style="filled",fontsize=18];
+    B421 -> B422
+    B422 [shape=box, label="422"];
+    B422 -> B433
+    B433 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B433 -> B505
+    B433 -> B434
+    B434 [shape=box, label="434"];
+    B434 -> B440
+    B440 [shape=box, label=" RtlInitString", color="grey", style="filled",fontsize=18];
+    B440 -> B441
+    B441 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B441 -> B442
+    B442 [shape=box, label="442"];
+    B442 -> B212
+    B501 [shape=box, label="501"];
+    B501 -> B503
+    B503 [shape=box, label="503"];
+    B503 -> B433
+    B505 [shape=box, label="505"];
+    B505 -> B515
+    B515 [shape=box, label=" CreateFileW", color="grey", style="filled",fontsize=18];
+    B515 -> B522
+    B515 -> B516
+    B516 [shape=box, label="516"];
+    B516 -> B503
+    B522 [shape=box, label="522"];
+    B522 -> B528
+    B528 [shape=box, label="528"];
+    B528 -> B529
+    B529 [shape=box, label=" memset", color="grey", style="filled",fontsize=18];
+    B529 -> B534
+    B529 -> B532
+    B529 -> B530
+    B530 [shape=box, label="530"];
+    B530 -> B528
+    B532 [shape=box, label="532"];
+    B532 -> B528
+    B534 [shape=box, label="534"];
+    B534 -> B538
+    B538 [shape=box, label=" RtlTimeToTimeFields", color="grey", style="filled",fontsize=18];
+    B538 -> B539
+    B539 [shape=box, label="539"];
+    B539 -> B559
+    B559 [shape=box, label="559"];
+    B559 -> B571
+    B571 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B571 -> B673
+    B571 -> B608
+    B571 -> B572
+    B572 [shape=box, label="572"];
+    B572 -> B574
+    B574 [shape=box, label="574"];
+    B574 -> B578
+    B578 [shape=box, label="578"];
+    B578 -> B579
+    B579 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B579 -> B646
+    B579 -> B645
+    B579 -> B632
+    B579 -> B580
+    B580 [shape=box, label="580"];
+    B580 -> B590
+    B590 [shape=box, label=" NtReadFile", color="grey", style="filled",fontsize=18];
+    B590 -> B675
+    B590 -> B591
+    B591 [shape=box, label="591"];
+    B591 -> B607
+    B591 -> B593
+    B593 [shape=box, label="593"];
+    B593 -> B596
+    B596 [shape=box, label="596"];
+    B596 -> B599
+    B596 -> B598
+    B598 [shape=box, label="598"];
+    B598 -> B596
+    B599 [shape=box, label="599"];
+    B599 -> B601
+    B601 [shape=box, label="601"];
+    B601 -> B604
+    B601 -> B601
+    B604 [shape=box, label="604"];
+    B604 -> B605
+    B605 [shape=box, label="605"];
+    B605 -> B578
+    B607 [shape=box, label="607"];
+    B607 -> B559
+    B608 [shape=box, label="608"];
+    B608 -> B611
+    B611 [shape=box, label="611"];
+    B611 -> B619
+    B619 [shape=box, label=" GetFileSizeEx", color="grey", style="filled",fontsize=18];
+    B619 -> B620
+    B620 [shape=box, label="620"];
+    B620 -> B627
+    B620 -> B623
+    B623 [shape=box, label="623"];
+    B623 -> B611
+    B627 [shape=box, label="627"];
+    B627 -> B628
+    B628 [shape=box, label="628"];
+    B628 -> B579
+    B632 [shape=box, label="632"];
+    B632 -> B634
+    B634 [shape=box, label="634"];
+    B634 -> B637
+    B634 -> B634
+    B637 [shape=box, label="637"];
+    B637 -> B638
+    B638 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B638 -> B692
+    B638 -> B689
+    B638 -> B687
+    B638 -> B685
+    B638 -> B681
+    B638 -> B671
+    B638 -> B628
+    B638 -> B668
+    B638 -> B666
+    B638 -> B639
+    B639 [shape=box, label="639"];
+    B639 -> B642
+    B642 [shape=box, label="642"];
+    B642 -> B579
+    B645 [shape=box, label="645"];
+    B645 -> B646
+    B646 [shape=box, label="646"];
+    B646 -> B670
+    B646 -> B655
+    B655 [shape=box, label="655"];
+    B655 -> B658
+    B658 [shape=box, label="658"];
+    B658 -> B661
+    B661 [shape=box, label=" NtWriteFile", color="grey", style="filled",fontsize=18];
+    B661 -> B662
+    B662 [shape=box, label="662"];
+    B662 -> B638
+    B666 [shape=box, label="666"];
+    B666 -> B628
+    B668 [shape=box, label="668"];
+    B668 -> B642
+    B670 [shape=box, label="670"];
+    B670 -> B658
+    B671 [shape=box, label="671"];
+    B671 -> B559
+    B673 [shape=box, label="673"];
+    B673 -> B574
+    B675 [shape=box, label="675"];
+    B675 -> B683
+    B675 -> B677
+    B677 [shape=box, label="677"];
+    B677 -> B642
+    B681 [shape=box, label="681"];
+    B681 -> B605
+    B683 [shape=box, label="683"];
+    B683 -> B642
+    B685 [shape=box, label="685"];
+    B685 -> B628
+    B687 [shape=box, label="687"];
+    B687 -> B642
+    B689 [shape=box, label="689"];
+    B689 -> B642
+    B692 [shape=box, label="692"];
+    B692 -> B694
+    B694 [shape=box, label="694"];
+    B694 -> B707
+    B694 -> B701
+    B701 [shape=box, label="701"];
+    B701 -> B707
+    B707 [shape=box, label="707"];
+    B707 -> B708
+    B708 [shape=box, label=" NtClose", color="grey", style="filled",fontsize=18];
+    B708 -> B709
+    B709 [shape=box, label="709"];
+    B709 -> B712
+    B709 -> B710
+    B710 [shape=box, label="710"];
+    B710 -> B694
+    B712 [shape=box, label="712"];
+    B712 -> B717
+    B717 [shape=box, label="717"];
+    B717 -> B719
+    B719 [shape=box, label=" fopen", color="grey", style="filled",fontsize=18];
+    B719 -> B725
+    B719 -> B720
+    B720 [shape=box, label="720"];
+    B720 -> B719
+    B725 [shape=box, label="725"];
+    B725 -> B726
+    B726 [shape=box, label=" feof", color="grey", style="filled",fontsize=18];
+    B726 -> B742
+    B726 -> B727
+    B727 [shape=box, label="727"];
+    B727 -> B733
+    B727 -> B728
+    B728 [shape=box, label="728"];
+    B728 -> B730
+    B730 [shape=box, label=" fscanf", color="grey", style="filled",fontsize=18];
+    B730 -> B731
+    B731 [shape=box, label="731"];
+    B731 -> B726
+    B733 [shape=box, label="733"];
+    B733 -> B735
+    B735 [shape=box, label=" fprintf", color="grey", style="filled",fontsize=18];
+    B735 -> B746
+    B735 -> B745
+    B735 -> B741
+    B735 -> B725
+    B735 -> B740
+    B735 -> B738
+    B735 -> B736
+    B736 [shape=box, label="736"];
+    B736 -> B735
+    B738 [shape=box, label="738"];
+    B738 -> B735
+    B740 [shape=box, label="740"];
+    B740 -> B735
+    B741 [shape=box, label="741"];
+    B741 -> B735
+    B742 [shape=box, label="742"];
+    B742 -> B728
+    B742 -> B743
+    B743 [shape=box, label="743"];
+    B743 -> B735
+    B745 [shape=box, label="745"];
+    B745 -> B735
+    B746 [shape=box, label="746"];
+    B746 -> B747
+    B747 [shape=box, label=" fclose", color="grey", style="filled",fontsize=18];
+    B747 -> B749
+    B747 -> B748
+    B748 [shape=box, label="748"];
+    B748 -> B747
+    B749 [shape=box, label="749"];
+    B749 -> B717
+}

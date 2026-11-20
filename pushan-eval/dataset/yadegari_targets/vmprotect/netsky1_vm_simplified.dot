@@ -1,0 +1,104 @@
+digraph G {
+	size="10,10";
+    fontname = Helvetica;
+    fontsize =14;
+    center = TRUE;
+    ratio = auto;
+    B0 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B0 -> B1
+    B1 [shape=box, label="1"];
+    B1 -> B6
+    B1 -> B2
+    B2 [shape=box, label="2"];
+    B2 -> B5
+    B5 [shape=box, label=" GetModuleBaseNameA", color="grey", style="filled",fontsize=18];
+    B5 -> B6
+    B6 [shape=box, label="6"];
+    B6 -> B8
+    B8 [shape=box, label=" CloseHandle", color="grey", style="filled",fontsize=18];
+    B8 -> B78
+    B8 -> B11
+    B8 -> B9
+    B9 [shape=box, label="9"];
+    B9 -> B11
+    B11 [shape=box, label="11"];
+    B11 -> B12
+    B12 [shape=box, label=" _strupr", color="grey", style="filled",fontsize=18];
+    B12 -> B13
+    B13 [shape=box, label="13"];
+    B13 -> B40
+    B13 -> B16
+    B16 [shape=box, label="16"];
+    B16 -> B32
+    B16 -> B19
+    B19 [shape=box, label="19"];
+    B19 -> B21
+    B21 [shape=box, label="21"];
+    B21 -> B25
+    B25 [shape=box, label=" OpenProcess", color="grey", style="filled",fontsize=18];
+    B25 -> B26
+    B26 [shape=box, label="26"];
+    B26 -> B6
+    B26 -> B28
+    B28 [shape=box, label="28"];
+    B28 -> B31
+    B31 [shape=box, label=" EnumProcessModules", color="grey", style="filled",fontsize=18];
+    B31 -> B1
+    B32 [shape=box, label="32"];
+    B32 -> B25
+    B40 [shape=box, label="40"];
+    B40 -> B80
+    B40 -> B43
+    B43 [shape=box, label="43"];
+    B43 -> B50
+    B50 [shape=box, label=" FreeLibrary", color="grey", style="filled",fontsize=18];
+    B50 -> B88
+    B50 -> B54
+    B50 -> B51
+    B51 [shape=box, label="51"];
+    B51 -> B54
+    B54 [shape=box, label="54"];
+    B54 -> B56
+    B56 [shape=box, label=" toupper", color="grey", style="filled",fontsize=18];
+    B56 -> B57
+    B56 -> B54
+    B57 [shape=box, label="57"];
+    B57 -> B60
+    B60 [shape=box, label=" GetVersionExA", color="grey", style="filled",fontsize=18];
+    B60 -> B61
+    B61 [shape=box, label="61"];
+    B61 -> B82
+    B61 -> B62
+    B62 [shape=box, label="62"];
+    B62 -> B63
+    B63 [shape=box, label="63"];
+    B63 -> B64
+    B64 [shape=box, label=" LoadLibraryA", color="grey", style="filled",fontsize=18];
+    B64 -> B65
+    B65 [shape=box, label="65"];
+    B65 -> B68
+    B68 [shape=box, label=" GetProcAddress", color="grey", style="filled",fontsize=18];
+    B68 -> B72
+    B68 -> B71
+    B68 -> B69
+    B69 [shape=box, label="69"];
+    B69 -> B68
+    B71 [shape=box, label="71"];
+    B71 -> B68
+    B72 [shape=box, label="72"];
+    B72 -> B76
+    B76 [shape=box, label=" EnumProcesses", color="grey", style="filled",fontsize=18];
+    B76 -> B77
+    B77 [shape=box, label="77"];
+    B77 -> B86
+    B77 -> B21
+    B78 [shape=box, label="78"];
+    B78 -> B12
+    B80 [shape=box, label="80"];
+    B80 -> B21
+    B82 [shape=box, label="82"];
+    B82 -> B63
+    B86 [shape=box, label="86"];
+    B86 -> B21
+    B88 [shape=box, label="88"];
+}

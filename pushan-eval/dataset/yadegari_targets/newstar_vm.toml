@@ -1,0 +1,6 @@
+name = "newstar_vm_yadegari"
+obfuscator = "vmprotect"
+original_binary = "./original_binaries/newstar-infect.exe"
+deobfuscated_cfg = "./vmprotect/newstar-infect_vm_simplified.dot"
+original_func = 0x401090
+only_calls = true

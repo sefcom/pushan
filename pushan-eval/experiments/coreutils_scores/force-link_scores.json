@@ -1,0 +1,1 @@
+{"try_link": {"exact": 0, "max": 2, "pushan": [1.0, 0, 0, 0, 1, 1], "hu": 1.0, "vj": 0}, "samedir_template": {"exact": 4.0, "max": 24, "pushan": [0.8333333333333334, 4.0, 1, 1, 13, 11], "hu": 5.0, "vj": 3}, "try_symlink": {"exact": 0, "max": 2, "pushan": [1.0, 0, 0, 0, 1, 1], "hu": 1.0, "vj": 0}}

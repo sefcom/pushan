@@ -1,0 +1,1 @@
+{"usage": {"exact": 0, "max": 16, "pushan": [1.0, 0, 0, 0, 8, 8], "hu": 4.0, "vj": 0}, "next_item": {"exact": 0, "max": 12, "pushan": [1.0, 0, 0, 0, 6, 6], "hu": 3.0, "vj": 0}, "print_kth": {"exact": 0, "max": 2, "pushan": [1.0, 0, 0, 0, 1, 1], "hu": 1.0, "vj": 0}, "is_range_start_index": {"exact": 0, "max": 2, "pushan": [1.0, 0, 0, 0, 1, 1], "hu": 1.0, "vj": 0}}

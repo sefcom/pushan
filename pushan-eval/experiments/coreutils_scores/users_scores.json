@@ -1,0 +1,1 @@
+{"usage": {"exact": 0, "max": 16, "pushan": [1.0, 0, 0, 0, 8, 8], "hu": 4.0, "vj": 0}, "userid_compare": {"exact": 0, "max": 2, "pushan": [1.0, 0, 0, 0, 1, 1], "hu": 1.0, "vj": 0}, "users": {"exact": 0, "max": 10, "pushan": [1.0, 0, 0, 0, 5, 5], "hu": 3.0, "vj": 0}, "main": {"exact": 4.0, "max": 22, "pushan": [0.8181818181818181, 4.0, 1, 1, 10, 12], "hu": 5.0, "vj": 5}}

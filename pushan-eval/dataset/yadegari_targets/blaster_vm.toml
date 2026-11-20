@@ -1,0 +1,6 @@
+name = "blaster_vm_yadegari"
+obfuscator = "vmprotect"
+original_binary = "./original_binaries/blaster.exe"
+deobfuscated_cfg = "./vmprotect/blaster_vm_simplified.dot"
+original_func = 0x403910
+only_calls = true

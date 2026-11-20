@@ -1,0 +1,1 @@
+{"usage": {"exact": 0, "max": 16, "pushan": [1.0, 0, 0, 0, 8, 8], "hu": 4.0, "vj": 0}, "write_error": {"exact": 0, "max": 2, "pushan": [1.0, 0, 0, 0, 1, 1], "hu": 1.0, "vj": 0}, "xputchar": {"exact": 0, "max": 10, "pushan": [1.0, 0, 0, 0, 5, 5], "hu": 3.0, "vj": 0}}

@@ -1,0 +1,6 @@
+name = "hunatcha_vm_yadegari"
+obfuscator = "vmprotect"
+original_binary = "./original_binaries/huffman.exe"
+deobfuscated_cfg = "./vmprotect/hunatcha_vm_simplified.dot"
+original_func = 0x401250
+only_calls = true

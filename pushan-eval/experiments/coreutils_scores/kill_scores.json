@@ -1,0 +1,1 @@
+{"usage": {"exact": 0, "max": 16, "pushan": [1.0, 0, 0, 0, 8, 8], "hu": 4.0, "vj": 0}, "print_table_row": {"exact": 3.0, "max": 9, "pushan": [0.4444444444444444, 5.0, 1, 2, 3, 6], "hu": 2.0, "vj": 5}, "send_signals": {"exact": 0, "max": 50, "pushan": [1.0, 0, 0, 0, 25, 25], "hu": 10.0, "vj": 0}}

@@ -1,0 +1,111 @@
+digraph G {
+	size="10,10";
+    fontname = Helvetica;
+    fontsize =14;
+    center = TRUE;
+    ratio = auto;
+    B0 [shape=box, label="0"];
+    B0 -> B1
+    B1 [shape=box, label="1"];
+    B1 -> B4
+    B1 -> B3
+    B3 [shape=box, label="3"];
+    B3 -> B1
+    B4 [shape=box, label="4"];
+    B4 -> B7
+    B7 [shape=box, label=" DeleteFileA", color="grey", style="filled",fontsize=18];
+    B7 -> B8
+    B8 [shape=box, label="8"];
+    B8 -> B10
+    B10 [shape=box, label=" MoveFileA", color="grey", style="filled",fontsize=18];
+    B10 -> B11
+    B11 [shape=box, label="11"];
+    B11 -> B15
+    B15 [shape=box, label=" CopyFileA", color="grey", style="filled",fontsize=18];
+    B15 -> B16
+    B16 [shape=box, label="16"];
+    B16 -> B1175
+    B1175 [shape=box, label="1175"];
+    B1175 -> B1542
+    B1175 -> B1177
+    B1177 [shape=box, label="1177"];
+    B1177 -> B1503
+    B1503 [shape=box, label=" CreateFileA", color="grey", style="filled",fontsize=18];
+    B1503 -> B1504
+    B1504 [shape=box, label="1504"];
+    B1504 -> B1525
+    B1525 [shape=box, label=" CreateFileMappingA", color="grey", style="filled",fontsize=18];
+    B1525 -> B1526
+    B1526 [shape=box, label="1526"];
+    B1526 -> B1175
+    B1542 [shape=box, label="1542"];
+    B1542 -> B1543
+    B1543 [shape=box, label=" MapViewOfFile", color="grey", style="filled",fontsize=18];
+    B1543 -> B1544
+    B1544 [shape=box, label="1544"];
+    B1544 -> B1555
+    B1555 [shape=box, label=" VirtualAlloc", color="grey", style="filled",fontsize=18];
+    B1555 -> B1556
+    B1556 [shape=box, label="1556"];
+    B1556 -> B1561
+    B1561 [shape=box, label=" memset", color="grey", style="filled",fontsize=18];
+    B1561 -> B1562
+    B1562 [shape=box, label="1562"];
+    B1562 -> B1563
+    B1563 [shape=box, label="1563"];
+    B1563 -> B1564
+    B1564 [shape=box, label=" memcpy", color="grey", style="filled",fontsize=18];
+    B1564 -> B1647
+    B1564 -> B1637
+    B1564 -> B1566
+    B1564 -> B1565
+    B1565 [shape=box, label="1565"];
+    B1565 -> B1563
+    B1566 [shape=box, label="1566"];
+    B1566 -> B1567
+    B1567 [shape=box, label=" rand", color="grey", style="filled",fontsize=18];
+    B1567 -> B1568
+    B1568 [shape=box, label="1568"];
+    B1568 -> B1629
+    B1629 [shape=box, label=" strncmp", color="grey", style="filled",fontsize=18];
+    B1629 -> B1630
+    B1630 [shape=box, label="1630"];
+    B1630 -> B1563
+    B1637 [shape=box, label="1637"];
+    B1637 -> B1641
+    B1641 [shape=box, label=" IsBadReadPtr", color="grey", style="filled",fontsize=18];
+    B1641 -> B1656
+    B1641 -> B1654
+    B1641 -> B1652
+    B1641 -> B1649
+    B1641 -> B1645
+    B1641 -> B1642
+    B1642 [shape=box, label="1642"];
+    B1642 -> B1641
+    B1645 [shape=box, label="1645"];
+    B1645 -> B1563
+    B1647 [shape=box, label="1647"];
+    B1647 -> B1641
+    B1649 [shape=box, label="1649"];
+    B1649 -> B1641
+    B1652 [shape=box, label="1652"];
+    B1652 -> B1641
+    B1654 [shape=box, label="1654"];
+    B1654 -> B1641
+    B1656 [shape=box, label="1656"];
+    B1656 -> B1662
+    B1662 [shape=box, label=" UnmapViewOfFile", color="grey", style="filled",fontsize=18];
+    B1662 -> B1663
+    B1663 [shape=box, label="1663"];
+    B1663 -> B1667
+    B1667 [shape=box, label=" VirtualFree", color="grey", style="filled",fontsize=18];
+    B1667 -> B1668
+    B1668 [shape=box, label="1668"];
+    B1668 -> B1670
+    B1670 [shape=box, label=" CloseHandle", color="grey", style="filled",fontsize=18];
+    B1670 -> B1674
+    B1670 -> B1671
+    B1671 [shape=box, label="1671"];
+    B1671 -> B1670
+    B1674 [shape=box, label="1674"];
+}

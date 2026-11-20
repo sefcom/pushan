@@ -1,0 +1,6 @@
+name = "netsky_th_yadegari"
+obfuscator = "themida"
+original_binary = "./original_binaries/netsky1.exe"
+deobfuscated_cfg = "./themida/netsky1_th_simplified.dot"
+original_func = 0x401740
+only_calls = true

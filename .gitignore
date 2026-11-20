@@ -1,0 +1,65 @@
+/pushan-eval-main.zip
+/plan.md
+/outputs/
+/reports/
+/validation/
+__pycache__/
+*.pyc
+
+# Generated sample analysis artifacts. Keep supplied inputs and C references tracked.
+/samples/**/logs/
+/samples/**/*.log
+/samples/**/*.svg
+/samples/**/*.dot
+/samples/**/*.png
+/samples/**/*.pdf
+/samples/**/*.pickle
+/samples/**/*.pkl
+/samples/**/*.tmp
+/samples/**/*.jsonl
+/samples/**/*_dump.json
+/samples/**/*_dump.json.gz
+/samples/**/*_predecomp.json
+/samples/**/*_predecomp.json.gz
+/samples/**/inst_count.txt
+/samples/**/total_node_count
+/samples/**/unconstrained_ip_variables
+/samples/**/runtime_hooked_addrs
+/samples/**/bad_ret_stack_writes
+/samples/**/calls_as_rets
+/samples/**/same_branch_points
+/samples/**/rep_movsb_addr_pickle*
+/samples/**/pickled_*
+/samples/**/merge_state_to_symb*
+/samples/**/symbolizer_z3_time_prof_iter_*
+/samples/**/*_symbolizer_cfg_pickle
+/samples/**/data_sens_cfg
+/samples/**/initial_full_cfg
+/samples/**/mid_way_cfg
+/samples/**/mid_graph_result
+/samples/**/before_get_put
+/samples/**/after_get_put
+/samples/**/themida_simplification_cfg
+# Original VirusTotal files are supplied privately by the user. Memory dumps are allowed.
+/private-inputs/
+**/b97fee512e8f5611aa23a86bbbad3844556ddfe191c331e93cccef2603825d5e
+**/0c7806ff710d34d12075d8d0b728a58723fbcb3b3f9ef94ef5a247eeed94f0d6
+**/c82ecb56a7ebd461c99e9c292861105eb7c49c88dac5d3ea853035654be88a62
+/samples/cnicdriver_sys_b97fee512e/**/*.exe
+/samples/cnicdriver_sys_b97fee512e/**/*.sys
+/samples/cnicdriver_sys_b97fee512e/**/*.dll
+/samples/multikey_sys_0c7806ff/**/*.exe
+/samples/multikey_sys_0c7806ff/**/*.sys
+/samples/multikey_sys_0c7806ff/**/*.dll
+/samples/pchunter_1_0_0_5_2018_04_c82ecb56a7/**/*.exe
+/samples/pchunter_1_0_0_5_2018_04_c82ecb56a7/**/*.sys
+/samples/pchunter_1_0_0_5_2018_04_c82ecb56a7/**/*.dll
+
+# Only the primary CNICDriver configuration is released.
+**/cnicdriver_sys_b97fee512e_top6_vm_targets/
+
+# Private imported source snapshot; publish only the curated samples/ copies.
+/malware_samples_vmp/
+
+# Exclude the unverified address-fixed result.
+**/last_decomp_result_addrfixed.c

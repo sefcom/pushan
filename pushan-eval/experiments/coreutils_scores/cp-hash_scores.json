@@ -1,0 +1,1 @@
+{"src_to_dest_hash": {"exact": 0, "max": 2, "pushan": [1.0, 0, 0, 0, 1, 1], "hu": 1.0, "vj": 0}, "src_to_dest_compare": {"exact": 6.0, "max": 16, "pushan": [0.5, 8.0, 2, 4, 11, 5], "hu": 3.0, "vj": 10}, "src_to_dest_free": {"exact": 0, "max": 2, "pushan": [1.0, 0, 0, 0, 1, 1], "hu": 1.0, "vj": 0}}

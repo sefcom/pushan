@@ -1,0 +1,15 @@
+digraph G {
+	size="10,10";
+    fontname = Helvetica;
+    fontsize =14;
+    center = TRUE;
+    ratio = auto;
+    B0 [shape=box, label=" or eax, 0x2 \l mov dword [0x12fe9c], 0x0 \l"];
+    B0 -> B1
+    B1 [shape=box, label=" mov eax, [0x12ff64] \l mov [0x12fee4], eax \l mov edx, [0x12fee4] \l mov [0x12fe18], edx \l mov eax, [0x12ff38] \l mov [0x12fee4], eax \l mov edx, [0x12fe18] \l mov [0x12fee0], edx \l mov edx, [0x12fee0] \l mov eax, [0x12fee4] \l imul edx \l mov [0x12fee4], eax \l jno dword 0x4070ff \l"];
+    B1 -> B29
+    B1 -> B14
+    B14 [shape=box, label=" mov edx, [0x12fee4] \l mov [0x12fe10], edx \l nop  \l mov dword [0x12fee4], 0x0 \l mov edx, [0x12fe10] \l mov ebp, 0x12fee0 \l mov [0x12fee0], edx \l mov eax, [0x12fee0] \l add [ebp+0x4], eax \l mov edx, [0x12fee4] \l mov [0x12fe18], edx \l mov edx, [0x12fe18] \l mov [0x12fee4], edx \l mov edx, [0x12fee4] \l mov [0x12ff10], edx \l"];
+    B14 -> B1
+    B29 [shape=box, label=" mov edx, [0x12fee4] \l mov [0x12fe10], edx \l mov eax, [0x12ff00] \l mov [0x12fee4], eax \l mov edx, [0x12fe10] \l mov ebp, 0x12fee0 \l mov [0x12fee0], edx \l mov eax, [0x12fee0] \l add [ebp+0x4], eax \l mov edx, [0x12fee4] \l mov [0x12fe18], edx \l mov edx, [0x12fe18] \l mov [0x12fee4], edx \l mov edx, [0x12fee4] \l mov [0x12ff00], edx \l mov ebx, 0x3 \l or ebx, 0x0 \l"];
+}

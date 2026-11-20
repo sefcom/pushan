@@ -1,0 +1,46 @@
+digraph G {
+	size="10,10";
+    fontname = Helvetica;
+    fontsize =14;
+    center = TRUE;
+    ratio = auto;
+    B0 [shape=box, label="0"];
+    B0 -> B1
+    B1 [shape=box, label=" GetSystemDirectoryA", color="grey", style="filled",fontsize=18];
+    B1 -> B2
+    B2 [shape=box, label="2"];
+    B2 -> B7
+    B7 [shape=box, label=" GetModuleHandleA", color="grey", style="filled",fontsize=18];
+    B7 -> B8
+    B8 [shape=box, label="8"];
+    B8 -> B13
+    B13 [shape=box, label=" GetModuleFileNameA", color="grey", style="filled",fontsize=18];
+    B13 -> B14
+    B14 [shape=box, label="14"];
+    B14 -> B25
+    B25 [shape=box, label=" CopyFileA", color="grey", style="filled",fontsize=18];
+    B25 -> B26
+    B26 [shape=box, label="26"];
+    B26 -> B29
+    B29 [shape=box, label=" lstrcpy", color="grey", style="filled",fontsize=18];
+    B29 -> B30
+    B30 [shape=box, label="30"];
+    B30 -> B76
+    B76 [shape=box, label=" RegCreateKeyA", color="grey", style="filled",fontsize=18];
+    B76 -> B81
+    B76 -> B77
+    B77 [shape=box, label="77"];
+    B77 -> B76
+    B81 [shape=box, label="81"];
+    B81 -> B92
+    B92 [shape=box, label=" RegSetValueExA", color="grey", style="filled",fontsize=18];
+    B92 -> B93
+    B93 [shape=box, label="93"];
+    B93 -> B95
+    B95 [shape=box, label=" RegCloseKey", color="grey", style="filled",fontsize=18];
+    B95 -> B98
+    B95 -> B96
+    B96 [shape=box, label="96"];
+    B96 -> B95
+    B98 [shape=box, label="98"];
+}

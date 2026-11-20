@@ -1,0 +1,112 @@
+digraph G {
+	size="10,10";
+    fontname = Helvetica;
+    fontsize =14;
+    center = TRUE;
+    ratio = auto;
+    B0 [shape=box, label="0"];
+    B0 -> B8
+    B8 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B8 -> B100
+    B8 -> B9
+    B9 [shape=box, label="9"];
+    B9 -> B10
+    B10 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B10 -> B11
+    B11 [shape=box, label="11"];
+    B11 -> B12
+    B12 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B12 -> B13
+    B13 [shape=box, label="13"];
+    B13 -> B36
+    B36 [shape=box, label=" FindFirstFileExW", color="grey", style="filled",fontsize=18];
+    B36 -> B37
+    B37 [shape=box, label="37"];
+    B37 -> B59
+    B59 [shape=box, label="59"];
+    B59 -> B63
+    B63 [shape=box, label=" RtlDosPathNameToNtPathName_U", color="grey", style="filled",fontsize=18];
+    B63 -> B64
+    B64 [shape=box, label="64"];
+    B64 -> B70
+    B70 [shape=box, label=" NtOpenFile", color="grey", style="filled",fontsize=18];
+    B70 -> B200
+    B70 -> B71
+    B71 [shape=box, label="71"];
+    B71 -> B78
+    B78 [shape=box, label="78"];
+    B78 -> B84
+    B84 [shape=box, label=" CopyFileExW", color="grey", style="filled",fontsize=18];
+    B84 -> B271
+    B84 -> B97
+    B84 -> B222
+    B84 -> B85
+    B85 [shape=box, label="85"];
+    B85 -> B96
+    B96 [shape=box, label="96"];
+    B96 -> B97
+    B97 [shape=box, label="97"];
+    B97 -> B98
+    B98 [shape=box, label="98"];
+    B98 -> B8
+    B100 [shape=box, label="100"];
+    B100 -> B270
+    B100 -> B105
+    B105 [shape=box, label="105"];
+    B105 -> B108
+    B108 [shape=box, label="108"];
+    B108 -> B110
+    B110 [shape=box, label=" RtlEnterCriticalSection", color="grey", style="filled",fontsize=18];
+    B110 -> B277
+    B110 -> B111
+    B111 [shape=box, label="111"];
+    B111 -> B223
+    B111 -> B113
+    B113 [shape=box, label=" RtlAllocateHeap", color="grey", style="filled",fontsize=18];
+    B113 -> B114
+    B114 [shape=box, label="114"];
+    B114 -> B122
+    B122 [shape=box, label="122"];
+    B122 -> B283
+    B122 -> B193
+    B193 [shape=box, label="193"];
+    B193 -> B59
+    B200 [shape=box, label="200"];
+    B200 -> B78
+    B222 [shape=box, label="222"];
+    B222 -> B98
+    B223 [shape=box, label="223"];
+    B223 -> B273
+    B223 -> B226
+    B226 [shape=box, label="226"];
+    B226 -> B231
+    B226 -> B229
+    B229 [shape=box, label="229"];
+    B229 -> B231
+    B231 [shape=box, label="231"];
+    B231 -> B236
+    B236 [shape=box, label=" memmove", color="grey", style="filled",fontsize=18];
+    B236 -> B242
+    B236 -> B237
+    B237 [shape=box, label="237"];
+    B237 -> B236
+    B242 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B242 -> B243
+    B243 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B243 -> B244
+    B244 [shape=box, label="244"];
+    B244 -> B122
+    B270 [shape=box, label="270"];
+    B270 -> B108
+    B271 [shape=box, label="271"];
+    B271 -> B96
+    B273 [shape=box, label="273"];
+    B273 -> B276
+    B276 [shape=box, label=" ", color="grey", style="filled",fontsize=18];
+    B276 -> B114
+    B277 [shape=box, label="277"];
+    B277 -> B282
+    B282 [shape=box, label=" NtQueryDirectoryFile", color="grey", style="filled",fontsize=18];
+    B282 -> B114
+    B283 [shape=box, label="283"];
+}

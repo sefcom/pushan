@@ -1,0 +1,6 @@
+name = "newstar_th_yadegari"
+obfuscator = "themida"
+original_binary = "./original_binaries/newstar-infect.exe"
+deobfuscated_cfg = "./themida/newstar-infect_th_simplified.dot"
+original_func = 0x401090
+only_calls = true

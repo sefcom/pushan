@@ -1,0 +1,1 @@
+angr @ git+https://github.com/angr/angr.git@temp/deob_fixes --no-binary capstone
