@@ -40,6 +40,8 @@ __pycache__/
 /samples/**/before_get_put
 /samples/**/after_get_put
 /samples/**/themida_simplification_cfg
+# Tigress large-scale runs write their result next to the paper reference (paper_decomp_result.c)
+/samples/tigress-large-scale/challenges/*/last_decomp_result.c
 # Original VirusTotal files are supplied privately by the user. Memory dumps are allowed.
 /private-inputs/
 **/b97fee512e8f5611aa23a86bbbad3844556ddfe191c331e93cccef2603825d5e
