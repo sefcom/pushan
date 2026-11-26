@@ -1,0 +1,587 @@
+int VM_1()
+{
+    unsigned long long v0;  // [bp-0x2b0], Other Possible Types: unsigned long, unsigned int, unsigned long long *, char *, unsigned short *, unsigned int *
+    unsigned long v1;  // [bp-0x2a8], Other Possible Types: unsigned long long *, unsigned long long, char, char *, unsigned short, unsigned short *, unsigned int, unsigned int *
+    unsigned long v2;  // [bp-0x2a0], Other Possible Types: unsigned long long, unsigned long long *, unsigned int, unsigned int *
+    unsigned long v3;  // [bp-0x298], Other Possible Types: unsigned long long, unsigned long long *
+    unsigned long v4;  // [bp-0x290], Other Possible Types: unsigned long long
+    unsigned long v5;  // [bp-0x288]
+    unsigned long long v6;  // [bp-0xa8]
+    unsigned long long v7;  // [bp-0xa0], Other Possible Types: unsigned long, unsigned int, char
+    char v8;  // [bp-0x9f]
+    char v9;  // [bp-0x9e]
+    char v10;  // [bp-0x9d]
+    unsigned short v11;  // [bp-0x9c], Other Possible Types: unsigned int
+    char v12;  // [bp-0x9b]
+    unsigned short v13;  // [bp-0x9a]
+    unsigned int v14;  // [bp-0x98]
+    unsigned int v15;  // [bp-0x94]
+    unsigned long v16;  // [bp-0x90], Other Possible Types: unsigned short
+    unsigned short v17;  // [bp-0x8e]
+    unsigned long v18;  // [bp-0x88]
+    unsigned short v19;  // [bp-0x84]
+    unsigned short v20;  // [bp-0x82]
+    unsigned long long v21;  // [bp-0x80]
+    unsigned long long v22;  // [bp-0x78]
+    unsigned long v23;  // [bp-0x70], Other Possible Types: unsigned long long, unsigned int
+    unsigned int v24;  // [bp-0x6c], Other Possible Types: char
+    char v25;  // [bp-0x6b]
+    char v26;  // [bp-0x6a]
+    char v27;  // [bp-0x69]
+    char v28;  // [bp-0x64]
+    unsigned long long v29;  // [bp-0x5e]
+    unsigned int v30;  // [bp-0x54]
+    char v31;  // [bp-0x50]
+    unsigned short v32;  // [bp-0x4e]
+    char v33;  // [bp-0x4c]
+    char v34;  // [bp-0x44]
+    unsigned short v35;  // [bp-0x42]
+    char v36;  // [bp-0x40]
+    unsigned int v37;  // [bp-0x3e]
+    unsigned short v38;  // [bp-0x34]
+    unsigned int v39;  // [bp-0x30]
+    unsigned int v40;  // [bp-0x2c]
+    unsigned long long *v42;  // rdi
+    unsigned long v43;  // rsi
+
+    v6 = (547493770 | *(v42)) * 128;
+    v7 = ((547493770 | *(v42)) * 128 & *(v42)) - -85702333;
+    *((unsigned long long *)&v14) = *(v42) << ((char)(64 - (1 | 15 & __ROR__((547493770 | *(v42)) * 128, 15) >> 1)) & 63) | *(v42) >> ((char)(1 | 15 & __ROR__((547493770 | *(v42)) * 128, 15) >> 1) & 63);
+    v16 = (((547493770 | *(v42)) * 128 & *(v42)) - -85702333) * 900524438 + *(v42);
+    v21 = 95173824 << ((char)(1 | 7 & *(v42) * 339171186 >> 2) & 63) ^ (((547493770 | *(v42)) * 128 & *(v42)) - -85702333) * 900524438 + *(v42) | ((547493770 | *(v42)) * 128 & *(v42)) - -85702333 | *(v42);
+    v22 = (*(v42) >> 7) * 0x80000000000000 | *(v42) >> 16;
+    v23 = ...;
+    v28 = *((char *)&v23 + 7);
+    v27 = *((char *)&v23 + 5);
+    v25 = v28;
+    v18 = ...;
+    v29 = 1;
+    while (true)
+    {
+        v0 = v29 < 6;
+        if (!v0)
+            break;
+        v3 = v29 * 8;
+        v2 = v3;
+        v1 = v2 + (char *)&v6;
+        v0 = *(v1);
+        v30 = v0;
+        v3 = v29 * 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v0 = 4 + v1;
+        v0 = *(v0);
+        v4 = v29 * 8;
+        v3 = v4;
+        v2 = v3 + (char *)&v6;
+        *(v2) = v0;
+        v4 = v29 * 8;
+        v3 = v4;
+        v2 = (int)v3 + (char *)&v6;
+        v1 = 4 + v2;
+        *(v1) = v30;
+        v2 = -1 + v29;
+        v2 *= 8;
+        v1 = v2;
+        v0 = (int)v1 + (char *)&v6;
+        v0 = *(v0);
+        v0 = 31 & v0;
+        v0 *= 8;
+        v3 = 2 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v1 = *(v1);
+        v0 |= v1;
+        v3 = 2 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        *(v1) = v0;
+        v0 = 7 & v18;
+        v0 *= 4;
+        v3 = -1 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v1 = *(v1);
+        v0 |= v1;
+        v3 = -1 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        *(v1) = v0;
+        v4 = -1 + v29;
+        v4 *= 8;
+        v3 = v4;
+        v2 = (int)v3 + (char *)&v6;
+        v1 = 2 + v2;
+        v1 = *(v1);
+        v31 = v1;
+        v3 = -1 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v0 = 2 + v1;
+        v4 = -1 + v29;
+        v4 *= 8;
+        v3 = v4;
+        v2 = (int)v3 + (char *)&v6;
+        v1 = 5 + v2;
+        v1 = *(v1);
+        *(v0) = v1;
+        v3 = -1 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v0 = 5 + v1;
+        *(v0) = v31;
+        v4 = -1 + v29;
+        v4 *= 8;
+        v3 = v4;
+        v2 = (int)v3 + (char *)&v6;
+        v1 = 3 + v2;
+        v1 = *(v1);
+        v31 = v1;
+        v3 = -1 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v0 = 3 + v1;
+        v4 = -1 + v29;
+        v4 *= 8;
+        v3 = v4;
+        v2 = (int)v3 + (char *)&v6;
+        v1 = 7 + v2;
+        v1 = *(v1);
+        *(v0) = v1;
+        v3 = -1 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v0 = 7 + v1;
+        *(v0) = v31;
+        v2 = 2 + v29;
+        v2 *= 8;
+        v1 = v2;
+        v0 = (int)v1 + (char *)&v6;
+        v0 = *(v0);
+        v0 = 63 & v0;
+        v0 *= 16;
+        v0 |= v7;
+        v7 = v0;
+        v3 = v29 * 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v1 = *(v1);
+        v0 = v1 + v21;
+        v3 = v29 * 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        *(v1) = v0;
+        v2 = -1 + v29;
+        v2 *= 8;
+        v1 = v2;
+        v0 = (int)v1 + (char *)&v6;
+        *((unsigned long long *)&v0) = *(v0);
+        v4 = -1 + v29;
+        v4 *= 8;
+        v3 = v4;
+        v2 = (int)v3 + (char *)&v6;
+        v2 = *(v2);
+        v2 >>= 2;
+        v2 = 7 & v2;
+        v1 = 1 | v2;
+        *((long long *)&v0) = *((long long *)&v0) << ((char)v1 & 63);
+        *((long long *)&v14) = *((long long *)&v0);
+        v2 = v29 * 8;
+        v1 = v2;
+        v0 = (int)v1 + (char *)&v6;
+        v0 = *(v0);
+        v0 = v23 + v0;
+        v0 = 7 & v0;
+        v0 *= 4;
+        v3 = -1 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v1 = *(v1);
+        v0 |= v1;
+        v3 = -1 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        *(v1) = v0;
+        v2 = -1 + v29;
+        v2 *= 8;
+        v1 = v2;
+        v0 = (int)v1 + (char *)&v6;
+        v0 = *(v0);
+        v0 = 7 & v0;
+        v0 *= 4;
+        v3 = v29 * 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v1 = *(v1);
+        v0 |= v1;
+        v3 = v29 * 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        *(v1) = v0;
+        v4 = 2 + v29;
+        v4 *= 8;
+        v3 = v4;
+        v2 = (int)v3 + (char *)&v6;
+        v1 = 4 + v2;
+        v1 = *(v1);
+        v32 = v1;
+        v3 = 2 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v0 = 4 + v1;
+        v4 = 2 + v29;
+        v4 *= 8;
+        v3 = v4;
+        v2 = (int)v3 + (char *)&v6;
+        v1 = 6 + v2;
+        v1 = *(v1);
+        *(v0) = v1;
+        v3 = 2 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v0 = 6 + v1;
+        *(v0) = v32;
+        v0 = 31 & *((long long *)&v14);
+        v0 *= 8;
+        v0 |= v23;
+        v23 = v0;
+        v2 = v29 * 8;
+        v1 = v2;
+        v0 = (int)v1 + (char *)&v6;
+        v0 = *(v0);
+        v0 = 15 & v0;
+        v0 *= 4;
+        v0 |= v21;
+        v21 = v0;
+        v3 = -1 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v1 = *(v1);
+        v0 = v22 * v1;
+        v3 = v29 * 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        *(v1) = v0;
+        v0 = 31 & v7;
+        v0 *= 8;
+        v3 = v29 * 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v1 = *(v1);
+        v0 |= v1;
+        v3 = v29 * 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        *(v1) = v0;
+        v0 = 15 & v16;
+        v0 *= 8;
+        v0 |= v6;
+        v6 = v0;
+        v2 = 2 + v29;
+        v2 *= 8;
+        v1 = v2;
+        v0 = (int)v1 + (char *)&v6;
+        v0 = *(v0);
+        v4 = -1 + v29;
+        v4 *= 8;
+        v3 = v4;
+        v2 = (int)v3 + (char *)&v6;
+        v2 = *(v2);
+        v2 >>= 2;
+        v2 = 15 & v2;
+        v1 = 1 | v2;
+        v1 = 64 - v1;
+        v0 >>= (char)v1 & 63;
+        v3 = 2 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v1 = *(v1);
+        v5 = -1 + v29;
+        v5 *= 8;
+        v4 = v5;
+        v3 = (int)v4 + (char *)&v6;
+        v3 = *(v3);
+        v3 >>= 2;
+        v3 = 15 & v3;
+        v2 = 1 | v3;
+        v1 <<= (char)v2 & 63;
+        v0 |= v1;
+        v3 = 2 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        *(v1) = v0;
+        v4 = 2 + v29;
+        v4 *= 8;
+        v3 = v4;
+        v2 = (int)v3 + (char *)&v6;
+        v1 = 3 + v2;
+        v1 = *(v1);
+        v33 = v1;
+        v3 = 2 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v0 = 3 + v1;
+        v4 = 2 + v29;
+        v4 *= 8;
+        v3 = v4;
+        v2 = (int)v3 + (char *)&v6;
+        v1 = 1 + v2;
+        v1 = *(v1);
+        *(v0) = v1;
+        v3 = 2 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v0 = 1 + v1;
+        *(v0) = v33;
+        v2 = 2 + v29;
+        v2 *= 8;
+        v1 = v2;
+        v0 = (int)v1 + (char *)&v6;
+        v0 = *(v0);
+        v3 = v29 * 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v1 = *(v1);
+        v0 = v1 - v0;
+        v3 = 2 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        *(v1) = v0;
+        v0 = 7 & v21;
+        v0 *= 4;
+        v3 = -1 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v1 = *(v1);
+        v0 |= v1;
+        v3 = -1 + v29;
+        v3 *= 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        *(v1) = v0;
+        v3 = v29 * 8;
+        v2 = v3;
+        v1 = (int)v2 + (char *)&v6;
+        v0 = v1;
+        v4 = v29 * 8;
+        v3 = v4;
+        v2 = (int)v3 + (char *)&v6;
+        v1 = 4 + v2;
+        v1 = *(v1);
+        *(v0) = v1;
+        v0 = 1 + v29;
+        v29 = v0;
+    }
+    v2 = v23 >> 4;
+    v2 = 15 & v2;
+    v1 = 1 | v2;
+    v1 = 64 - v1;
+    v0 = v22 << ((char)v1 & 63);
+    v3 = v23 >> 4;
+    v3 = 15 & v3;
+    v2 = 1 | v3;
+    v1 = v22 >> ((char)v2 & 63);
+    v0 |= v1;
+    v1 = v18 - v21;
+    v0 ^= v1;
+    v3 = v7 >> 1;
+    v3 = 7 & v3;
+    v2 = 1 | v3;
+    v1 = v6 >> ((char)v2 & 63);
+    v3 = *((long long *)&v14) - v16;
+    v3 >>= 3;
+    v3 = 15 & v3;
+    v2 = 1 | v3;
+    v2 = 64 - v2;
+    v1 >>= (char)v2 & 63;
+    v4 = v7 >> 1;
+    v4 = 7 & v4;
+    v3 = 1 | v4;
+    v2 = v6 >> ((char)v3 & 63);
+    v4 = *((long long *)&v14) - v16;
+    v4 >>= 3;
+    v4 = 15 & v4;
+    v3 = 1 | v4;
+    v2 <<= (char)v3 & 63;
+    v1 |= v2;
+    v0 = v1 != v0;
+    if (v0)
+    {
+        v0 = v16 + v21;
+        v0 = 63 & v0;
+        v0 *= 16;
+        v0 |= v22;
+        v22 = v0;
+        v0 = 31 & v16;
+        v0 *= 8;
+        v0 |= v23;
+        v23 = v0;
+        v0 = v16 - v6;
+        v21 = v0;
+        v1 = *((short *)((char *)&v16 + 2));
+        v17 = v16;
+        v16 = v1;
+        v1 = *((char *)&v7 + 1);
+        v8 = v7;
+        v7 = v1;
+        v0 = v6 + v7;
+        v0 = 15 & v0;
+        v0 *= 4;
+        v0 |= v7;
+        v7 = v0;
+        v2 = v21 >> 2;
+        v2 = 7 & v2;
+        v1 = 1 | v2;
+        v0 = v23 << ((char)v1 & 63);
+        v0 = 15 & v0;
+        v0 *= 4;
+        v0 |= v7;
+        v7 = v0;
+        v0 = 7 & v6;
+        v0 *= 4;
+        v0 |= v6;
+        v6 = v0;
+        v2 = v21 >> 3;
+        v2 = 15 & v2;
+        v1 = 1 | v2;
+        v1 = 64 - v1;
+        v0 = v23 << ((char)v1 & 63);
+        v3 = v21 >> 3;
+        v3 = 15 & v3;
+        v2 = 1 | v3;
+        v1 = v23 >> ((char)v2 & 63);
+        v0 |= v1;
+        v0 = 31 & v0;
+        v0 *= 16;
+        v0 |= v22;
+        v22 = v0;
+        v0 = 15 & v0;
+        v0 *= 4;
+        v0 |= v7;
+        v7 = v0;
+    }
+    else
+    {
+        v1 = *((char *)&v7 + 2);
+        v9 = v7;
+        v7 = v1;
+        v34 = *((char *)&v7 + 3);
+        v10 = *((char *)&v7 + 5);
+        v12 = v34;
+        v0 = 31 & v16;
+        v0 *= 16;
+        v0 |= v22;
+        v22 = v0;
+        v0 = 15 & v23;
+        v0 *= 8;
+        v0 |= v23;
+        v23 = v0;
+        v0 = v6 + v23;
+        v23 = v0;
+        v0 = 15 & v18;
+        v0 *= 4;
+        v0 |= v7;
+        v7 = v0;
+        v35 = *((short *)((char *)&v7 + 6));
+        v13 = *((short *)((char *)&v7 + 4));
+        v11 = v35;
+        v35 = v11;
+        v11 = v13;
+        v13 = v35;
+        v0 = 31 & v22;
+        v0 *= 16;
+        v0 |= v23;
+        v23 = v0;
+        v36 = *((char *)&v23 + 6);
+        v26 = *((char *)&v23 + 4);
+        v24 = v36;
+        v36 = *((char *)&v23 + 7);
+        v27 = v26;
+        v26 = v36;
+        v37 = v14;
+        v0 = (&v14)[1];
+        v14 = v0;
+        v0 = *((int *)((char *)&v23 + 4));
+        v24 = v23;
+        v23 = v0;
+        v38 = *((short *)((char *)&v18 + 6));
+        v20 = *((short *)((char *)&v18 + 4));
+        v19 = v38;
+        v39 = v14;
+        v0 = v37;
+        v14 = v0;
+        v0 = v39;
+        v15 = v14;
+        v14 = v0;
+        v0 = v22 | v18;
+        v0 = 7 & v0;
+        v0 *= 4;
+        v0 |= v22;
+        v22 = v0;
+        v0 = v18 * v18;
+        v16 = v0;
+        v0 = 15 & v6;
+        v0 *= 4;
+        v0 |= v16;
+        v16 = v0;
+        v0 = *((int *)&v11);
+        v11 = v7;
+        v7 = v0;
+        v40 = v7;
+        v0 = v11;
+        v7 = v0;
+        v11 = v40;
+    }
+    v2 = v7 >> 1;
+    v2 = 7 & v2;
+    v1 = 1 | v2;
+    v0 = v6 << ((char)v1 & 63);
+    v3 = v16 >> 1;
+    v3 = 15 & v3;
+    v2 = 1 | v3;
+    v2 = 64 - v2;
+    *((long long *)&v1) = *((long long *)&v14) << ((char)v2 & 63);
+    v4 = v16 >> 1;
+    v4 = 15 & v4;
+    v3 = 1 | v4;
+    *((long long *)&v2) = *((long long *)&v14) >> ((char)v3 & 63);
+    *((long long *)&v1) = *((long long *)&v1) | *((long long *)&v2);
+    v0 = *((long long *)&v1) + v0;
+    v1 = v18 * v21;
+    v3 = v23 | v22;
+    v3 >>= 4;
+    v3 = 15 & v3;
+    v2 = 1 | v3;
+    v2 = 64 - v2;
+    v1 <<= (char)v2 & 63;
+    v2 = v18 * v21;
+    v4 = v23 | v22;
+    v4 >>= 4;
+    v4 = 15 & v4;
+    v3 = 1 | v4;
+    v2 >>= (char)v3 & 63;
+    v1 |= v2;
+    v0 *= v1;
+    v1 = v43;
+    *(v1) = v0;
+    return 0;
+}

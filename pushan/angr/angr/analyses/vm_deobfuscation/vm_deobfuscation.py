@@ -745,6 +745,9 @@ class VMDeobfuscation(Analysis):
         self.project.vm_deob_dump_path = self.project_dir / "decompiled_dump.json.gz"
 
 
+        # Final state of the verification run (set when only_verification_test=True)
+        self.final_state = None
+
         DUMP = "dump"
         LOAD = "load"
         THEMIDA = True
@@ -755,7 +758,7 @@ class VMDeobfuscation(Analysis):
 
 
             verification_state_copy = verification_state.copy()
-            self.perform_semantic_verification(new_cfg, self.project, start_state=verification_state_copy, start_addr=start_addr,semantic_verf_hooks=semantic_verf_hooks)
+            self.final_state = self.perform_semantic_verification(new_cfg, self.project, start_state=verification_state_copy, start_addr=start_addr,semantic_verf_hooks=semantic_verf_hooks)
             return
 
         if self.project.arch.bits == 32:
@@ -1210,7 +1213,10 @@ class VMDeobfuscation(Analysis):
                     break
 
             pickled_file_name = self.project_dir / "themida_simplification_cfg"
-            new_cfg = self.pickle_dump_load_cfg(new_cfg, pickled_file_name, DUMP)
+            if _project_bool_attr(self.project, "vm_deob_save_verification_cfg", False):
+                new_cfg = self.pickle_dump_load_cfg(new_cfg, pickled_file_name, DUMP, force=True)
+            else:
+                new_cfg = self.pickle_dump_load_cfg(new_cfg, pickled_file_name, DUMP)
 
         # pickled_file_name = self.project_dir / "themida_simplification_cfg"
         # new_cfg = self.pickle_dump_load_cfg(None, pickled_file_name, LOAD)
@@ -2051,7 +2057,7 @@ class VMDeobfuscation(Analysis):
 
         return cfg
 
-    def pickle_dump_load_cfg(self, cfg, pickled_file_name, dump_or_load=None,):
+    def pickle_dump_load_cfg(self, cfg, pickled_file_name, dump_or_load=None, force=False):
         if dump_or_load is None:
             return
 
@@ -2059,7 +2065,7 @@ class VMDeobfuscation(Analysis):
             # Debugging snapshots: nothing in the pipeline or in PUSHAN-evaluation reads
             # them back, and they run ~25 MB apiece. The commented-out LOAD call sites
             # need them, so keep a way to turn them back on.
-            if not _project_bool_attr(self.project, "vm_deob_dump_cfg_pickles", False):
+            if not force and not _project_bool_attr(self.project, "vm_deob_dump_cfg_pickles", False):
                 return cfg
             try:
                 with open(pickled_file_name,'wb') as final_cfg_pickle:
@@ -3429,6 +3435,7 @@ class VMDeobfuscation(Analysis):
         new_cfg = proj.analyses.CFGConcreteExecution(model=new_model, keep_state=True, iropt_level=1,
                                                    resolve_indirect_jumps=True)
 
+        final_state = None
         for node in new_cfg.graph.nodes():
             succs = new_cfg.get_successors(node)
             if len(succs) == 0 and node.input_state is not None:
@@ -3436,7 +3443,6 @@ class VMDeobfuscation(Analysis):
                 print(node)
                 print(final_state.posix.dumps(1))
         print("Done")
-        import ipdb;ipdb.set_trace()
         if semantic_verf_hooks:
             for symbol_addr, proc in semantic_verf_hooks:
                 if isinstance(symbol_addr, str):
@@ -3448,6 +3454,7 @@ class VMDeobfuscation(Analysis):
                 else:
                     proj.hook(symbol_addr, angr.SIM_PROCEDURES['stubs']['ReturnUnconstrained'](cc=proj.factory._default_cc(start_state.arch), prototype=proc.prototype),replace=True)
                     #proj.unhook(symbol_addr)
+        return final_state
 
 
     def convert_to_atom(self, vex_inst, tyenv, byte_width):

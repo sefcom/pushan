@@ -58,6 +58,10 @@ samples/just_if_vmp/last_decomp_result.c
 samples/just_if_vmp/raw_ail_pickle.pickle
 ```
 
+## Tigress large-scale evaluation
+
+`samples/tigress-large-scale/` contains the 1000 Tigress-virtualized binaries from the large-scale evaluation, the paper's per-sample results and the solve scripts. Run one sample with `./run_sample.sh <sample>` from that directory in the `/opt/pushan` environment. See its [README](samples/tigress-large-scale/README.md), which also explains how to get Tigress 2.2 to generate new samples.
+
 ## Appendix C: CNICDriver, PCHunter and MultiKey
 
 The three drivers and their reference C results are directly under `samples/`, in the directories listed below. The original VirusTotal files are **not distributed**. Obtain each required input privately and place it beside the matching `script.py`, using its SHA-256 as the filename:

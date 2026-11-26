@@ -50,6 +50,8 @@
 /samples/**/before_get_put
 /samples/**/after_get_put
 /samples/**/themida_simplification_cfg
+# Tigress large-scale runs write their result next to the paper reference (paper_decomp_result.c)
+/samples/tigress-large-scale/challenges/*/last_decomp_result.c
 # Private release-engineering material is not part of the image.
 /outputs/
 /reports/
