@@ -1213,8 +1213,10 @@ class VMDeobfuscation(Analysis):
                     break
 
             pickled_file_name = self.project_dir / "themida_simplification_cfg"
-            # Verification mode (only_verification_test) loads this one back, so it is written even with the debugging pickles off
-            new_cfg = self.pickle_dump_load_cfg(new_cfg, pickled_file_name, DUMP, force=True)
+            if _project_bool_attr(self.project, "vm_deob_save_verification_cfg", False):
+                new_cfg = self.pickle_dump_load_cfg(new_cfg, pickled_file_name, DUMP, force=True)
+            else:
+                new_cfg = self.pickle_dump_load_cfg(new_cfg, pickled_file_name, DUMP)
 
         # pickled_file_name = self.project_dir / "themida_simplification_cfg"
         # new_cfg = self.pickle_dump_load_cfg(None, pickled_file_name, LOAD)

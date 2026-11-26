@@ -33,6 +33,8 @@ def setup_angr_project(challenge_path: Path) -> tuple[angr.Project, angr.Analysi
     proj = angr.Project(challenge_path, auto_load_libs=False)
     # Graphviz runs out of memory drawing the large Tigress CFGs; the SVGs are debugging output only
     proj.vm_deob_draw_graphs = False
+    # Verification reloads this cache; other intermediate CFG snapshots stay disabled.
+    proj.vm_deob_save_verification_cfg = True
     cfg_fast_graph = proj.analyses.CFGFast(normalize=True, resolve_indirect_jumps=False)
 
     angr.SimState._presets['default']._default_plugins['sym_memory'] = DefaultListPagesMemory
