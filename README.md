@@ -10,7 +10,7 @@ PUSHAN recovers CFGs and C-like pseudocode from virtualization-obfuscated binari
 | Sample configurations, inputs and available reference results | `samples/` |
 | CFG similarity evaluator, reference datasets and tests | `pushan-eval/` |
 
-The Dockerfile installs the required Python environments. Component licenses are retained; see [notices](NOTICES.md).
+The Dockerfile installs the required Python environments. PUSHAN's original contributions are licensed under [BSD-2-Clause](LICENSE). Third-party components and samples retain their respective licenses and redistribution restrictions; see [notices](NOTICES.md).
 
 ## Build and start Docker
 
@@ -62,17 +62,22 @@ samples/just_if_vmp/raw_ail_pickle.pickle
 
 `samples/tigress-large-scale/` contains the 1000 Tigress-virtualized binaries from the large-scale evaluation, the paper's per-sample results and the solve scripts. Run one sample with `./run_sample.sh <sample>` from that directory in the `/opt/pushan` environment. See its [README](samples/tigress-large-scale/README.md), which also explains how to get Tigress 2.2 to generate new samples.
 
-## Appendix C: CNICDriver, PCHunter and MultiKey
+## VirusTotal case studies
 
-The three drivers and their reference C results are directly under `samples/`, in the directories listed below. The original VirusTotal files are **not distributed**. Obtain each required input privately and place it beside the matching `script.py`, using its SHA-256 as the filename:
+The four VMProtect case studies in Section VIII-F and Appendix C of the [paper](https://yancomm.net/papers/2027%20-%20NDSS%20-%20Pushan.pdf) have their configurations and reference C results directly under `samples/`. The original VirusTotal files are **not distributed**. Users with VirusTotal download access can obtain the originals through the reports below:
 
-| Sample directory | Required original (SHA-256 / VirusTotal) |
+| Sample directory | Original (SHA-256 / VirusTotal) |
 | --- | --- |
+| `diskgen` | [47ae162c83cfc2302f795774aa19fb5090817362781643224157e285244eb295](https://www.virustotal.com/gui/file/47ae162c83cfc2302f795774aa19fb5090817362781643224157e285244eb295) |
 | `cnicdriver_sys_b97fee512e` | [b97fee512e8f5611aa23a86bbbad3844556ddfe191c331e93cccef2603825d5e](https://www.virustotal.com/gui/file/b97fee512e8f5611aa23a86bbbad3844556ddfe191c331e93cccef2603825d5e) |
 | `multikey_sys_0c7806ff` | [0c7806ff710d34d12075d8d0b728a58723fbcb3b3f9ef94ef5a247eeed94f0d6](https://www.virustotal.com/gui/file/0c7806ff710d34d12075d8d0b728a58723fbcb3b3f9ef94ef5a247eeed94f0d6) |
 | `pchunter_1_0_0_5_2018_04_c82ecb56a7` | [c82ecb56a7ebd461c99e9c292861105eb7c49c88dac5d3ea853035654be88a62](https://www.virustotal.com/gui/file/c82ecb56a7ebd461c99e9c292861105eb7c49c88dac5d3ea853035654be88a62) |
 
-Use the `/opt/pushan` environment for these drivers too. Change to the corresponding directory under `/work/samples/` and run `python script.py`. These original filenames are excluded from Git and Docker builds. Keep the originals private. The diskgen memory dump is included.
+The `diskgen` case study (Section VIII-F, reference [45]) analyzes a VMProtect-protected DiskGenius crack obtained from VirusTotal. Its `script.py` uses the included memory dump, `diskgen_00007FF74DA70000.bin`, so downloading the original is optional for running the supplied analysis. The hash above identifies the original executable, not the memory dump.
+
+For CNICDriver, PCHunter and MultiKey (Appendix C), obtain each required original privately and place it beside the matching `script.py`, using its SHA-256 as the filename.
+
+Use the `/opt/pushan` environment for all four samples. Change to the corresponding directory under `/work/samples/` and run `python script.py`. The original filenames are excluded from Git and Docker builds. Keep the originals private.
 
 ## Evaluate CFG similarity
 

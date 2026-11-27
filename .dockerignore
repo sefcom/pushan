@@ -59,9 +59,13 @@
 
 # Original VirusTotal files are supplied privately by the user. Memory dumps are allowed.
 /private-inputs/
+**/47ae162c83cfc2302f795774aa19fb5090817362781643224157e285244eb295
 **/b97fee512e8f5611aa23a86bbbad3844556ddfe191c331e93cccef2603825d5e
 **/0c7806ff710d34d12075d8d0b728a58723fbcb3b3f9ef94ef5a247eeed94f0d6
 **/c82ecb56a7ebd461c99e9c292861105eb7c49c88dac5d3ea853035654be88a62
+samples/diskgen/**/*.exe
+samples/diskgen/**/*.sys
+samples/diskgen/**/*.dll
 samples/cnicdriver_sys_b97fee512e/**/*.exe
 samples/cnicdriver_sys_b97fee512e/**/*.sys
 samples/cnicdriver_sys_b97fee512e/**/*.dll
