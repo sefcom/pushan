@@ -1,6 +1,6 @@
 # PUSHAN artifact release
 
-Paper: [PUSHAN (NDSS 2027, PDF)](https://yancomm.net/papers/2027%20-%20NDSS%20-%20Pushan.pdf).
+We maintain the upstream PUSHAN port in [angr/angr#7680](https://github.com/angr/angr/pull/7680), which we plan to merge into angr.
 
 PUSHAN recovers CFGs and C-like pseudocode from virtualization-obfuscated binaries. This release contains:
 
@@ -11,6 +11,21 @@ PUSHAN recovers CFGs and C-like pseudocode from virtualization-obfuscated binari
 | CFG similarity evaluator, reference datasets and tests | `pushan-eval/` |
 
 The Dockerfile installs the required Python environments. PUSHAN's original contributions are licensed under [BSD-2-Clause](LICENSE). Third-party components and samples retain their respective licenses and redistribution restrictions; see [notices](NOTICES.md).
+
+## Citation
+
+Paper: [PUSHAN (NDSS 2027, PDF)](https://yancomm.net/papers/2027%20-%20NDSS%20-%20Pushan.pdf).
+
+If you use PUSHAN in your research, please cite:
+
+```bibtex
+@inproceedings{sudhir2027pushan,
+  title={{PUSHAN}: Trace-Free Deobfuscation of Virtualization-Obfuscated Binaries},
+  author={Sudhir, Ashwin and Basque, Zion Leonahenahe and Gibbs, Wil and Bajaj, Ati Priya and Singaria, Pulkit Singh and Zakocs, Mitchell and Hu, Jie and Schloegel, Moritz and Bao, Tiffany and Doup{\'e}, Adam and Shoshitaishvili, Yan and Wang, Ruoyu},
+  booktitle={Network and Distributed System Security Symposium (NDSS)},
+  year={2027}
+}
+```
 
 ## Build and start Docker
 
