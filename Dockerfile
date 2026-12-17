@@ -10,6 +10,7 @@ COPY pushan-eval/ /opt/release/pushan-eval/
 COPY requirements/eval.txt /opt/release/requirements/eval.txt
 RUN python3 -m venv /opt/eval && /opt/eval/bin/pip install --no-cache-dir -r /opt/release/requirements/eval.txt && /opt/eval/bin/pip install --no-cache-dir --no-build-isolation --no-deps /opt/src/pushan-eval-angr && cp -a /opt/release/pushan-eval /tmp/eval-package && /opt/eval/bin/pip install --no-cache-dir --no-build-isolation --no-deps /tmp/eval-package && rm -rf /tmp/eval-package && /opt/eval/bin/pip check
 COPY samples/ /opt/release/samples/
+COPY LICENSE NOTICES.md /opt/release/
 ENV PATH="/opt/pushan/bin:${PATH}"
 WORKDIR /work
 CMD ["bash"]

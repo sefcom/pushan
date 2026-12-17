@@ -1,0 +1,22 @@
+name: Release compliance
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release-compliance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Test release policy
+        run: python3 -m unittest discover -s tools -p 'test_check_release_compliance.py'
+      - name: Check tracked release paths
+        run: python3 tools/check_release_compliance.py

@@ -12,6 +12,8 @@ PUSHAN recovers CFGs and C-like pseudocode from virtualization-obfuscated binari
 
 The Dockerfile installs the required Python environments. PUSHAN's original contributions are licensed under [BSD-2-Clause](LICENSE). Third-party components and samples retain their respective licenses and redistribution restrictions; see [notices](NOTICES.md).
 
+Before publishing a source or container release, follow the [release compliance checklist](COMPLIANCE.md).
+
 ## Citation
 
 Paper: [PUSHAN (NDSS 2027, PDF)](https://yancomm.net/papers/2027%20-%20NDSS%20-%20Pushan.pdf).
